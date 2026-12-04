@@ -1,1 +1,6 @@
-# desmos-math-portal
+# A+ Skills SAT Math Desmos Training
+Static website; no build process or API key. Upload all files at the root of a GitHub repository, then Settings > Pages > Deploy from a branch > main / (root). Open the published URL. The hash routes work on project sites and can be linked directly (e.g. #lesson-9).
+
+The calculator uses https://www.desmos.com/calculator?embed in an iframe. Internet is required. The embed and calculator operations have not been live-tested in this environment; verify on the deployed site. A direct calculator link is included as fallback. The calculator resets when navigating between lessons. Progress is saved locally in the student's browser, not on a server. No student accounts or analytics.
+
+Edit lessons.js for content, style.css for visual styling, app.js for navigation and rendering. Examples are newly written from the topics in the two supplied training transcripts. Mathematical qualifications were added where appropriate: equal counts do not guarantee uniqueness, polynomial model selection is not based on point count alone, and regression can produce nonunique or approximate fits. Advanced numerical example is adapted to avoid claiming that b and c can be determined separately.
