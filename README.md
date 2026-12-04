@@ -1,4 +1,4 @@
-# A+ Skills SAT Math Desmos Training — Version 2
+# A+ Skills SAT & ACT Math Desmos Training — Version 4
 Upload all five files to the GitHub Pages root. No build step. The iframe now uses the full calculator URL without the graph-only embed parameter. Expand calculator provides more room; a direct link remains available. Internet required. Live Desmos embedding must be verified on the published site; third-party framing policies may change.
 
 18 lessons, 54 practice questions. Content in lessons.js. Existing standalone progress is retained using the original storage key. Standalone progress is browser/origin-specific, not account-specific.
